@@ -1,0 +1,12 @@
+{
+  "name": "naudio",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@ffmpeg/ffmpeg": "0.12.15",
+    "@ffmpeg/core": "0.12.10"
+  }
+}
